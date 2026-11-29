@@ -1,0 +1,10 @@
+# Ne JAMAIS publier le paquet personnel (corrigés reviser-dec : diffusion interdite)
+paquet-personnel*.json
+prive/
+*.personnel.json
+corrections-annales.json
+# Sauvegardes de progression
+dec-academy-sauvegarde*.json
+node_modules/
+tests/out/
+.DS_Store
